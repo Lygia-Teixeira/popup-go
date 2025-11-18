@@ -21,55 +21,50 @@ Implementado em PHP, JavaScript e CSS, com integração nativa à Biblioteca de 
 
 ## 📦 Instalação
 
-### **1. Upload manual**
+###  **1.Upload manual**
 1. Baixe ou clone o repositório:
    ```bash
    git clone https://github.com/lygia-teixeira/popup-go.git
 
-2.Compacte os arquivos em um .zip (popup-go.zip)
+ ## 2.Compacte os arquivos em um .zip (popup-go.zip)
 
-No WordPress, vá em:
+1. No WordPress, vá em:
+   Plugins ⏩ Adicionar novo ⏩ Enviar plugin
 
-Plugins → Adicionar novo → Enviar plugin
+3. Envie o arquivo .zip
 
-Envie o arquivo .zip
+4. Ative o plugin ☑️
 
-Ative o plugin
-
-2. Upload por FTP
+## 3. Upload por FTP
    Envie a pasta popup-go/ para:
-   -> /wp-content/plugins/
+    **/wp-content/plugins/**
    
-🛠️ Uso
+## 🛠️ Uso
 
-No painel WordPress, acesse o menu Pop-up Go
+1. No painel WordPress, acesse o menu Pop-up Go
 
-Clique em “Adicionar novo pop-up”
+2. Clique em “Adicionar novo pop-up”
 
-Configure:
+3. Configure:
 
-Imagem (upload ou escolha na mídia)
+- Imagem (upload ou escolha na mídia)
 
-Redirecionamento opcional
+- Redirecionamento opcional
 
-Local de exibição
+- Local de exibição
 
-Status ativo/inativo
+- Status ativo/inativo
 
-Salve
+4. Salve 💾
 
-Atualize o site e veja o pop-up funcionando
+Atualize o site e veja o pop-up funcionando ☑️
 
-🎨 Aparência e responsividade
+## 🎨 Aparência e responsividade
 
-A imagem é exibida mantendo proporção original
+- A imagem é exibida mantendo proporção original
 
-Restrições visuais garantem limite máximo de:
+- Restrições visuais garantem limite máximo de: 900px largura/800px altura
 
-900px largura
+- O botão de fechar é fixado próximo à imagem
 
-800px altura
-
-O botão de fechar é fixado próximo à imagem
-
-O fundo usa efeito overlay escurecido
+- O fundo usa efeito overlay escurecido
