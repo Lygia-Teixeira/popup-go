@@ -82,6 +82,10 @@ popup-go/
 - [ ] Agendamento por data de início/fim
 - [ ] Mover CSS inline do overlay para `style.css`
 
+## 🧭 Contexto
+
+Plugin criado por mim para uso em produção. Esta versão pública foi revisada e ampliada com assistência de IA (testes, documentação e reforços de segurança).
+
 ---
 
 Desenvolvido por [Lygia Teixeira](https://github.com/lygia-teixeira) · Licença [MIT](LICENSE)
